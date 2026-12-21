@@ -8,7 +8,20 @@
 </head>
 <body>
     <header>
-        <section class="hero">
+        <nav class="navbar">
+            <h2 class="logo">Afriza<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#project">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <header>
+        <section id="home" class="home">
         <h1>Hello, I'm Muhamad Afriza </h1>
         <span>Velaugust Ratony</span>
         <div class="genre-tags">
@@ -17,9 +30,15 @@
         </div>
         </section>
     </header>
-     <main>
-      <section class="about">
-        <div>
+
+    <!--ABOUT-->
+      <section id="about" class="about">
+          <h2 class="section-title">About <span>Me</span></h2>
+          <div class="about-content">
+            <div class="about-text">
+                <h3>Who Am I?</h3>
+
+        
             <p>a first-semester Informatics Engineering student at Pasundan University. 
                I was born in Bogor on August 26, 2007, 
                and I am a graduate of SMAN 3 Taruna Angkasa East Java.
@@ -33,23 +52,126 @@
                  a professional cybersecurity expert and make a positive contribution 
                  toward maintaining the security of the digital world.
             </p>
+            <div class="about-info">
+                <div class="info-box">
+                    <h4>Nama</h4>
+                    <p>Muhamad Afriza Velaugust Ratony</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Universitas</h4>
+                    <p>Universitas Pasundan</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Program Studi</h4>
+                    <p>Teknik Informatika</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Asal</h4>
+                    <p>Bogor, Jawa Barat</p>
+                </div>
+            </div>
         </div>
       </section>
-      <section class="skills">
-        <div>
-            <h2>My Skills</h2>
-            <ul>
-                <li><b>Running</b> (Intermediate)</li>
-                <li><b>HTML</b> (Beginner)</li>
-                <li><b>Swimming</b> (Intermediate)</li>
-            </ul>
-            
-            <p>
 
-            </p>
+      <!-- SKILLS -->
+      <section id="skills" class="skills">
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <p class="section-description">
+            some skills that I am currently 
+            learning and developing
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Running</h3>
+                <p>improving my running speed in a 12-minute test</p>
+            </div>
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>developing my skills in writing HTML code</p>
+            </div>
+             <div class="skill-card">
+                <h3>Swimming</h3>
+                <p>improving my swimming technique and endurance</p>
+            </div>
+            <div class="skill-card">
+                <h3>Marching Band</h3>
+                <p>increasing the number of songs in a marching band performance</p>
+            </div>
+
+        </div>
+      </section>
+     
+<!-- PROJECTS -->
+ <section id="project" class="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <p class="section-description">
+        some projects I have worked on
+    </p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="project1.jpg" alt="Project 1">
+            <div class="project-info">
+            <h3>Project 1</h3>
+            <p> a simple project that i am currently working </p>
+            <a href="home">View Project</a>
+        </div>
+    </div>
+    <div class="project-card">
+        <img src="project2.jpg" alt="Project 2">
+        <div class="project-info">
+            <h3>Project 2</h3>
+            <p>a simple project that i am currently working  </p>
+            <a href="home">View Project</a>
+    </div>
+
+    <div class="project-card">
+        <img src="project3.jpg" alt="Project 3">
+        <div class="project-info">
+            <h3>Project 3</h3>
+            <p>a simple project that i am currently working </p>
+            <a href="home">View Project</a>
+    </div>
+    </div>
+ </section>
+
+ <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact <span>Me</span></h2>
+
+    <p class="section-description">
+        if you want to contact me, you can 
+        reach me through the following channels
+    </p>
+
+    <div class="contact-container">
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>ratonyafriza@gmail.com</p>
+        </div>  
+        
+        <div class="contact-item">
+            <h3>Instagram</h3>
+            <p>@rizavlg</p>
         </div>
 
-      </section>
-     </main>
+        <div class="contact-item">
+            <h3>phone number</h3>
+            <p>+62 812-3456-7890</p>
+        </div>
+  </section>
+
+  <!--FOOTER-->
+  <footer>
+    <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+  </footer>
 </body>
 </html>
