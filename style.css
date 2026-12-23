@@ -37,3 +37,108 @@ header {
 span {
     color: #a78bfa;
 }
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #a78bfa;
+}
+
+/* HOME */
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.greeting {
+    color: #a78bfa;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+
+.home-content h2 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #c5c5d5;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8b5cf6;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+.home-image img {
+    width: 250px;
+    border-radius: 30px;
+    border: 3px solid #a78bfa;
+    display: block;
+}
+
+/* GENERAL SECTION */
+section:not(.home) {
+    padding: 90px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    text-align: center;
+    color: #b5b5c7;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+/* ABOUT */
+.about {
+    background: #17172b;
+}
+
+.about-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-top: 50px;
+}
