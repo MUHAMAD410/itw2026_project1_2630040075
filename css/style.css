@@ -305,22 +305,25 @@ header {
     background-color: #0b1120;
 }
 
+/* CONTACT CARD */
 .contact-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     max-width: 1000px;
-    margin: auto;
+    margin: 40px auto 0;
 }
 
 .contact-card,
 .contact-item {
     background-color: #1e293b;
-    padding: 25px;
-    border-radius: 10px;
+    padding: 25px 20px;
+    border-radius: 12px;
     text-align: center;
     border: 1px solid #334155;
-    transition: 0.3s;
+    transition: 0.3s ease;
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .contact-card:hover,
@@ -338,8 +341,104 @@ header {
 .contact-card p,
 .contact-item p {
     color: #cbd5e1;
+    font-size: 14px;
 }
 
+/* CONTACT FORM CONTAINER */
+.contact-form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto 0;
+    padding: 0 15px;
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 650px;
+    padding: 35px;
+    background: #17172b;
+    border: 1px solid #292944;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    color: white;
+    font-size: 15px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #10101e;
+    border: 1px solid #33334f;
+    border-radius: 8px;
+    outline: none;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #88889e;
+}
+
+.contact-btn {
+    width: 100%;
+    padding: 14px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+    color: #0b1120;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #0ea5e9;
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
 
 /* =================================
    8. FOOTER

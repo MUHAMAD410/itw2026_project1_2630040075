@@ -3,8 +3,10 @@
 - Nama :Muhamad Afriza Velaugust Ratony
 - NIM : 263040075
 - Kelas :B
-- Live : https://username.github.io/itw2026_project1_263040075
+- Live : https://muhamad410.github.io/itw2026_project1_2630040075/
+
 ## Deskripsi
+
 
 ## Desain
 - Palet warna : ... (dan alasannya)
