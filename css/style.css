@@ -290,15 +290,6 @@ header {
     margin-bottom: 20px;
 }
 
-.project-info a {
-    display: inline-block;
-    text-decoration: none;
-    background-color: #0284c7;
-    color: white;
-    padding: 9px 18px;
-    border-radius: 6px;
-    transition: 0.3s;
-}
 
 .project-info a:hover {
     background-color: #38bdf8;
