@@ -9,8 +9,8 @@
 
 
 ## Desain
-- Palet warna : ... (dan alasannya)
-- Font : ... (dan alasannya)
+- Palet warna :Dark navy dan Cyan blue (alasannya Warna gelap dan aksen cyan memberikan tampilan yang identik dengan desain teknologi modern.)
+- Font : Bricolage Grotesque dan DM Sans (alasannya Bricolage Grotesque digunakan pada bagian judul karena memiliki karakter huruf yang tegas dan unik, sedangkan DM Sans digunakan untuk teks deskripsi karena bentuknya sederhana dan mudah dibaca)
 ## Kredit aset
 - Foto hero oleh ... dari Unsplash (link)
 ## AI Log (lihat Bagian 5)
