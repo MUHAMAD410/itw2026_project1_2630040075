@@ -14,6 +14,7 @@ website portofolio seorang mahasiswa teknik informatika bernama Muhamad Afriza V
 ## Kredit aset
 - Foto hero adalah foto saya pribadi 
 ## AI Log (lihat Bagian 5)
-1.Chatgpt ()
+-membantu mencari warna dan font yang pas dan cocok
+-membantu menjelaskan beberapa kode agar bisa dipindahkan
+
 ## Bonus yang diklaim (lihat Bagian 8)
-- Dark mode: css/style.css, baris 120–160
